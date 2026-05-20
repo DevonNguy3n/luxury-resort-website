@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+:root {
+  --font-inter: "Inter", sans-serif;
+  --font-playfair: "Playfair Display", serif;
+}
+
+/* Reset dark mode auto-switching – resort site uses explicit dark sections */
+body {
+  font-family: var(--font-inter), system-ui, sans-serif;
+  background-color: #fafafa;
+  color: #1e293b;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Remove default outline, keep focus-visible for a11y */
+*:focus {
+  outline: none;
+}
+*:focus-visible {
+  outline: 2px solid #f59e0b;
+  outline-offset: 2px;
+}
+
+/* Prevent layout shift for fixed Navbar */
+main {
+  overflow-x: hidden;
+}
